@@ -5,6 +5,7 @@ import Privacy from "./pages/Privacy";
 import Terms from "./pages/Terms";
 import CapyMathPrivacy from "./pages/CapyMathPrivacy";
 import FitBuddyPrivacy from "./pages/FitBuddyPrivacy";
+import NinePrivacy from "./pages/NinePrivacy";
 import NotFound from "./pages/NotFound";
 
 // The SPA renders its sections after the browser's own fragment scroll has
@@ -28,6 +29,7 @@ export default function App() {
         <Route path="/terms" element={<Terms />} />
         <Route path="/capymath/privacy" element={<CapyMathPrivacy />} />
         <Route path="/fitbuddy/privacy" element={<FitBuddyPrivacy />} />
+        <Route path="/nine/privacy" element={<NinePrivacy />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
     </BrowserRouter>
