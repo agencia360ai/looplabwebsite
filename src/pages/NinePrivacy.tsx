@@ -55,8 +55,12 @@ export default function NinePrivacy() {
           </li>
           <li>
             We do not sell your information, and we never use your pregnancy or
-            health information for advertising. {APP_NAME} does not show ads
-            and does not include analytics or advertising SDKs.
+            health information for advertising. {APP_NAME} does not show ads.
+          </li>
+          <li>
+            We use Google Analytics for Firebase to understand how the app is
+            used, without your chats, entries, photos or health information.
+            You can turn it off in Analytics and ad measurement.
           </li>
           <li>
             Subscriptions are purchased through Google Play or the App Store and
@@ -177,6 +181,34 @@ export default function NinePrivacy() {
         </p>
       </Section>
 
+      <Section title="Usage analytics with Google (Firebase)">
+        <p>
+          The Android app includes Google Analytics for Firebase. We use it to
+          understand how {APP_NAME} is used and to improve it: sessions and how
+          long the app is used, how many people come back, which screens are
+          opened, and milestones such as finishing the first-day guide, saving
+          an appointment, adding a journal entry, a photo or an expense,
+          sending a message to Pip (only whether it was text or voice), sharing
+          with your household, seeing the {APP_NAME} Plus offer and
+          subscribing. These events do not include what you write or say, your
+          dates, symptoms, feelings, appointment details, photos, memories or
+          other pregnancy or health information.
+        </p>
+        <p>
+          Firebase uses an app-instance identifier and receives device and app
+          information such as the device model, operating system, app version,
+          language and an approximate location derived from the IP address. We
+          configure it not to collect the advertising identifier and not to use
+          this information for ad personalization. See{" "}
+          <ExternalLink href="https://policies.google.com/technologies/partner-sites">
+            how Google uses information from apps that use its services
+          </ExternalLink>
+          . Analytics is on by default; turning off Pip’s screen → You and your
+          data → Analytics and ad measurement stops collection from then on.
+          The iOS version does not include Firebase at this time.
+        </p>
+      </Section>
+
       <Section title="Health information">
         <p>
           Information about your pregnancy is sensitive. We use it only to
@@ -221,8 +253,8 @@ export default function NinePrivacy() {
           of information we hold, or to exercise privacy rights available where
           you live. Because there are no accounts, we may need details such as
           your subscription receipt to locate your record. We respond within
-          applicable legal time limits. RevenueCat and the app stores handle the
-          data they receive under their own retention practices.
+          applicable legal time limits. Google, RevenueCat and the app stores
+          handle the data they receive under their own retention practices.
         </p>
       </Section>
 
@@ -231,7 +263,7 @@ export default function NinePrivacy() {
           Looplab Studio operates from Panama City, Panama. Information may be
           processed in Panama, the United States and other countries where our
           service providers (our hosting provider, OpenRouter and AI model
-          providers, and RevenueCat) operate. Connections to our server are
+          providers, RevenueCat and Google) operate. Connections to our server are
           encrypted. Protect access to your device and its backups; no storage
           or communication method is completely secure.
         </p>
